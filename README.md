@@ -42,7 +42,23 @@ A public interactive version of the dashboard will be available here once develo
 
 ## 🖼️ Dashboard Preview
 
-*Dashboard screenshots will be added as the Tableau version is developed.*
+### State Bridge Replacement
+
+Provides an overview of bridge replacement candidates, structural condition ratings, geographic distribution, load posting, and bridge age
+
+![Power BI Dashboard Overview](powerbi-dashboard-overview.png)
+
+### Network Importance
+
+Evaluates bridge priority using network importance and risk factors, including freight routes, STRAHNET designation, load posting, scour criticality, and structural condition.
+
+![Network Importance](powerbi-network-importance.png)
+
+### Bridge Details
+
+Provides a structure-level view of condition ratings, restrictions, risk indicators, and network characteristics for individual bridges.
+
+![Bridge Details](powerbi-bridge-details.png)
 
 ## 📁 Data
 
