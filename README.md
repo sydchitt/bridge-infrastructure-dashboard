@@ -2,7 +2,7 @@
 
 An interactive data analytics dashboard designed to evaluate bridge infrastructure conditions, identify structural risks, and highlight bridges that may require prioritization for maintenance or replacement.
 
-> **Project Status:** 🚧 In Progress — Tableau version currently under development.
+> **Project Status:** Power BI version complete; Tableau public version in development
 
 ## 📊 Dashboard Overview
 
@@ -66,4 +66,4 @@ This repository does not distribute internal or restricted source data. The publ
 
 ## 🎯 Project Purpose
 
-This project demonstrates the use of data visualization and business intelligence tools to transform infrastructure inspection data into actionable information for asset management and infrastructure planning.
+This project demonstrates the use of data visualization and business intelligence tools to transform infrastructure inspection data into actionable information for asset management and infrastructure planning. The dashboard is designed to support data-driven prioritization, risk assessment, and operational decision-making.
